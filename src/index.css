@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+
+  --color-brand-primary: #0F172A; /* Deep Navy */
+  --color-brand-accent: #3B82F6; /* Modern Blue */
+  --color-brand-secondary: #6366F1; /* Indigo */
+}
+
+@layer base {
+  body {
+    @apply bg-white text-brand-primary;
+  }
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+  }
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/20;
+  }
+}
